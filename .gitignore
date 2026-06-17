@@ -1,0 +1,11 @@
+# KiCad temporary and backup files
+*.bak
+*.kicad_pcb-bak
+*.sch-bak
+*~_autosave-*
+*.tmp
+*-save.kicad_pcb
+fp-info-cache
+
+# Optional: Manufacturing outputs (uncomment if you don't want to track Gerbers)
+# Gerbers/
